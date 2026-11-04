@@ -1,0 +1,19 @@
+import java.util.Scanner;
+public class Ejerciciot4_14 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Escribe un número:");
+        int numero = Integer.parseInt(sc.nextLine());
+        if (numero % 2 == 0) {
+            System.out.println("El número es par.");
+        } else {
+            System.out.println("El número es impar.");
+        }
+        if (numero % 5 == 0) {
+            System.out.println("El número es divisible entre 5.");
+        } else {
+            System.out.println("El número no es divisible entre 5.");
+        }
+        sc.close();
+    }
+}
