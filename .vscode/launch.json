@@ -1,0 +1,434 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Cien",
+            "request": "launch",
+            "mainClass": "Cien",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Colores",
+            "request": "launch",
+            "mainClass": "Colores",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot1_1",
+            "request": "launch",
+            "mainClass": "Ejerciciot1_1",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot1_2",
+            "request": "launch",
+            "mainClass": "Ejerciciot1_2",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot1_3",
+            "request": "launch",
+            "mainClass": "Ejerciciot1_3",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot1_4",
+            "request": "launch",
+            "mainClass": "Ejerciciot1_4",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot1_5",
+            "request": "launch",
+            "mainClass": "Ejerciciot1_5",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot1_6",
+            "request": "launch",
+            "mainClass": "Ejerciciot1_6",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot1_7",
+            "request": "launch",
+            "mainClass": "Ejerciciot1_7",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot1_8",
+            "request": "launch",
+            "mainClass": "Ejerciciot1_8",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot1_9",
+            "request": "launch",
+            "mainClass": "Ejerciciot1_9",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot2_1",
+            "request": "launch",
+            "mainClass": "Ejerciciot2_1",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot2_2",
+            "request": "launch",
+            "mainClass": "Ejerciciot2_2",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot2_3",
+            "request": "launch",
+            "mainClass": "Ejerciciot2_3",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot2_4",
+            "request": "launch",
+            "mainClass": "Ejerciciot2_4",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot2_5",
+            "request": "launch",
+            "mainClass": "Ejerciciot2_5",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot2_6",
+            "request": "launch",
+            "mainClass": "Ejerciciot2_6",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot3_1",
+            "request": "launch",
+            "mainClass": "Ejerciciot3_1",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot3_10",
+            "request": "launch",
+            "mainClass": "Ejerciciot3_10",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot3_11",
+            "request": "launch",
+            "mainClass": "Ejerciciot3_11",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot3_12",
+            "request": "launch",
+            "mainClass": "Ejerciciot3_12",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot3_2",
+            "request": "launch",
+            "mainClass": "Ejerciciot3_2",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot3_3",
+            "request": "launch",
+            "mainClass": "Ejerciciot3_3",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot3_4",
+            "request": "launch",
+            "mainClass": "Ejerciciot3_4",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot3_5",
+            "request": "launch",
+            "mainClass": "Ejerciciot3_5",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot3_6",
+            "request": "launch",
+            "mainClass": "Ejerciciot3_6",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot3_7",
+            "request": "launch",
+            "mainClass": "Ejerciciot3_7",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot3_8",
+            "request": "launch",
+            "mainClass": "Ejerciciot3_8",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot3_9",
+            "request": "launch",
+            "mainClass": "Ejerciciot3_9",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot4_10",
+            "request": "launch",
+            "mainClass": "Ejerciciot4_10",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot4_12",
+            "request": "launch",
+            "mainClass": "Ejerciciot4_12",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot4_14",
+            "request": "launch",
+            "mainClass": "Ejerciciot4_14",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot4_16",
+            "request": "launch",
+            "mainClass": "Ejerciciot4_16",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot4_18",
+            "request": "launch",
+            "mainClass": "Ejerciciot4_18",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot4_2",
+            "request": "launch",
+            "mainClass": "Ejerciciot4_2",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot4_20",
+            "request": "launch",
+            "mainClass": "Ejerciciot4_20",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot4_22",
+            "request": "launch",
+            "mainClass": "Ejerciciot4_22",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot4_24",
+            "request": "launch",
+            "mainClass": "Ejerciciot4_24",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot4_4",
+            "request": "launch",
+            "mainClass": "Ejerciciot4_4",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot4_8",
+            "request": "launch",
+            "mainClass": "Ejerciciot4_8",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot5_1",
+            "request": "launch",
+            "mainClass": "Ejerciciot5_1",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot5_10",
+            "request": "launch",
+            "mainClass": "Ejerciciot5_10",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot5_15",
+            "request": "launch",
+            "mainClass": "Ejerciciot5_15",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot5_20",
+            "request": "launch",
+            "mainClass": "Ejerciciot5_20",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot5_25",
+            "request": "launch",
+            "mainClass": "Ejerciciot5_25",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot5_30",
+            "request": "launch",
+            "mainClass": "Ejerciciot5_30",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot5_35",
+            "request": "launch",
+            "mainClass": "Ejerciciot5_35",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot5_40",
+            "request": "launch",
+            "mainClass": "Ejerciciot5_40",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot5_45",
+            "request": "launch",
+            "mainClass": "Ejerciciot5_45",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot5_5",
+            "request": "launch",
+            "mainClass": "Ejerciciot5_5",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Ejerciciot5_50",
+            "request": "launch",
+            "mainClass": "Ejerciciot5_50",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Examen2",
+            "request": "launch",
+            "mainClass": "Examen2",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "HolaMundo",
+            "request": "launch",
+            "mainClass": "HolaMundo",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "LeerTeclado",
+            "request": "launch",
+            "mainClass": "LeerTeclado",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "LeerTeclado1",
+            "request": "launch",
+            "mainClass": "LeerTeclado1",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "LeerTeclado2",
+            "request": "launch",
+            "mainClass": "LeerTeclado2",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "Menu",
+            "request": "launch",
+            "mainClass": "Menu",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "OperadoresLogicos02",
+            "request": "launch",
+            "mainClass": "OperadoresLogicos02",
+            "projectName": "java_aae2c9dc"
+        },
+        {
+            "type": "java",
+            "name": "SentenciaSwitch",
+            "request": "launch",
+            "mainClass": "SentenciaSwitch",
+            "projectName": "java_aae2c9dc"
+        }
+    ]
+}

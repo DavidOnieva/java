@@ -12,7 +12,11 @@ public class Ejerciciot5_10 {
             i++;
             n = Integer.parseInt(sc.nextLine());
         }
+            if (i == 0) {
+                System.out.println("No se puede calcular la media de 0 números.");
+            } else {
             Double media = (double) suma / i;
             System.out.println("La media es: " + media);
+        }
     }
 }
