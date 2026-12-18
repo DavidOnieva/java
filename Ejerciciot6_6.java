@@ -23,5 +23,6 @@ public class Ejerciciot6_6 {
             System.out.println("¡Se han acabado los intentos!");
             System.out.println("El número era: " + numero);
         }
+    sc.close();
     }
 }

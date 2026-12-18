@@ -15,7 +15,7 @@ System.out.println("b || c = " + (b || c));
 System.out.println("a || b || c = " + (a || b || c));
 System.out.println("!a = " + !a);
 System.out.println("a || (6 > 10) = " + (a || (6 > 10)));
-System.out.println("((4 <= 4) || false) && (!a) = " + (((4 <= 4) || false) && (!a)));
+System.out.println("((4 <= 4) || false) && (!a) = " + (4 <= 4 && (!a)));
 System.out.println("((1 <= 4) && true) && (!c) = " + (((1 <= 4) && true) && (!c)));
 }
 }
